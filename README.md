@@ -2,7 +2,7 @@
 
 <p align="left">
   <a href="https://facebook.com" target="_blank"><img src="https://shields.io" alt="Facebook" /></a>
-  <a href="bokobo sandrine" target="_blank"><img src="https://shields.io" alt="LinkedIn" /></a>
+  <a href="Sandrine BOKOBO" target="_blank"><img src="https://shields.io" alt="LinkedIn" /></a>
 </p>
 
 ---
@@ -26,14 +26,3 @@
   <img src="https://shields.io" alt="Python" />
   <img src="https://shields.io" alt="Bash" />
 </p>
-
----
-
-### 📊 Live GitHub Analytics (Auto-updated)
-
-<p align="left">
-  <img src="https://vercel.app" alt="GitHub Stats" height="150" />
-  <img src="https://vercel.app" alt="Top Languages" height="150" />
-</p>
-
-

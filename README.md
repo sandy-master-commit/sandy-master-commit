@@ -1,28 +1,27 @@
-# Hi 👋, I'm Sandy
+👋 Hi, I'm Sandy
 
-<p align="left">
-  <a href="https://facebook.com" target="_blank"><img src="https://shields.io" alt="Facebook" /></a>
-  <a href="Sandrine BOKOBO" target="_blank"><img src="https://shields.io" alt="LinkedIn" /></a>
-</p>
+🎓 Master Informatique — DevOps
+💻 Analyste Programmeur | Future Ingénieure DevOps
 
----
+🧑‍💻 About me
 
-### 💻 About me – The professional side
+🐧 Linux
+🐳 Docker
+☸️ Kubernetes
+🔄 GitLab CI/CD
+📦 Harbor
+📊 Prometheus
+📈 Grafana
+🌐 Nginx
+☁️ AWS
 
-- 🎓 **Analyste Programmeur** passionnée par les technologies modernes.
-- 🚀 Future **Ingénieure DevOps** en plein apprentissage.
-- 🌱 *Learn by doing* : J'adore pratiquer pour monter en compétences.
-- ✉️ Me contacter : [bokobosandrine@gmail.com](mailto:bokobosandrine@gmail.com)
+🚀 Featured Projects
 
----
+📦 Harbor
+🔄 GitLab CI/CD
+📊 Monitoring
+☸️ Kubernetes
 
-### 🛠️ Tech Stack & Tools (DevOps)
+📚 Currently learning
 
-<p align="left">
-  <img src="https://shields.io" alt="Linux" />
-  <img src="https://shields.io" alt="Git" />
-  <img src="https://shields.io" alt="Docker" />
-  <img src="https://shields.io" alt="AWS" />
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="Bash" />
-</p>
+Cloud • DevSecOps • IaC • Observability
